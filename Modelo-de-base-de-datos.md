@@ -1,0 +1,1 @@
+Enlace al diseño de la base de datos: https://dbdiagram.io/d/6490131302bd1c4a5eb2b03f
